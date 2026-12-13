@@ -1,0 +1,9 @@
+@use '../../styles/settings/tokens' as t;
+
+.panel {
+  padding: 20px;
+  border: 1px solid var(--color-border-default);
+  border-radius: t.$radius-lg;
+  background-color: var(--color-surface-base);
+  box-shadow: var(--shadow-card);
+}

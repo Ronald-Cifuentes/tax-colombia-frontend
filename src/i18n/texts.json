@@ -1,0 +1,27 @@
+{
+  "common": {
+    "back": "Volver",
+    "close": "Cerrar",
+    "copyFailed": "No se pudo copiar al portapapeles",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "search": "Buscar",
+    "loadFailed": "No fue posible cargar la información: {reason}",
+    "pagination": "Paginación",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "enterprise": "Enterprise",
+    "actions": "Acciones",
+    "unexpectedError": "Error interno del servidor",
+    "fixFormErrors": "Por favor corrige los errores en el formulario",
+    "reload": "Recargar",
+    "somethingFailed": "Algo salió mal",
+    "notFound": "Not Found",
+    "noData": "Sin Datos",
+    "actionsColumn": "Acciones",
+    "habilitation": "Habilitación",
+    "production": "Producción",
+    "saving": "Guardando...",
+    "preview": "Vista Previa"
+  }
+}

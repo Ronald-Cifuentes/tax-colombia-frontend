@@ -1,0 +1,26 @@
+{
+  "logs": {
+    "title": "Laravel Log Viewer",
+    "author": "by Rap2h",
+    "darkMode": "Dark Mode",
+    "files": "Archivos de log",
+    "show": "Show",
+    "entries": "entries",
+    "search": "Search:",
+    "level": "Level",
+    "context": "Context",
+    "date": "Date",
+    "content": "Content",
+    "stack": "Ver traza",
+    "noMatches": "No matching records found",
+    "showing": "Showing {from} to {to} of {total} entries",
+    "showingNone": "Showing 0 to 0 of 0 entries",
+    "previous": "Previous",
+    "next": "Next",
+    "download": "Download file",
+    "clean": "Clean file",
+    "delete": "Delete file",
+    "confirm": "Are you sure?",
+    "tooBig": "Log file >50M, please download it."
+  }
+}

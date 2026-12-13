@@ -1,0 +1,107 @@
+@use '../../styles/settings/tokens' as t;
+@use '../../styles/settings/z-index' as z;
+@use '../../styles/tools/responsive' as r;
+@use '../../styles/tools/accessibility' as a11y;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: z.$z-modal;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: z.$z-modal-backdrop;
+  background-color: var(--color-backdrop);
+}
+
+.dialog {
+  position: relative;
+  z-index: z.$z-modal;
+  width: auto;
+  margin: t.$space-2;
+  padding: 0;
+  border: 0;
+  background-color: transparent;
+  color: inherit;
+  outline: none;
+
+  @include r.media-sm {
+    max-width: 500px;
+    margin: 1.75rem auto;
+  }
+}
+
+.lg {
+  @include r.media-lg {
+    max-width: 800px;
+  }
+}
+
+.xl {
+  @include r.media-lg {
+    max-width: 90vw;
+  }
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  border-radius: t.$radius-xl;
+  background-color: var(--color-surface-base);
+  background-clip: padding-box;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: t.$space-3;
+  padding: t.$space-4;
+}
+
+.title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: t.$font-weight-semibold;
+  line-height: 1.5;
+  color: var(--color-text-primary);
+}
+
+.close {
+  margin: -1rem -1rem -1rem auto;
+  padding: t.$space-4;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-primary);
+  font-size: 1.5rem;
+  font-weight: t.$font-weight-bold;
+  line-height: 1;
+  opacity: 0.5;
+  position: relative;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+
+  &:hover {
+    opacity: 0.75;
+  }
+}
+
+.body {
+  position: relative;
+  flex: 1 1 auto;
+  padding: t.$space-4;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: t.$space-2;
+  padding: 0.75rem;
+}

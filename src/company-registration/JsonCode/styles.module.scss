@@ -1,0 +1,33 @@
+.code {
+  margin: 0;
+  padding: 16px;
+  overflow: auto;
+  border-radius: 6px;
+  background-color: var(--color-code-surface);
+  color: var(--color-code-text);
+  font-family: var(--font-family-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  white-space: pre;
+}
+
+.key {
+  color: var(--color-code-key);
+}
+
+.string {
+  color: var(--color-code-string);
+}
+
+.number {
+  color: var(--color-code-number);
+}
+
+.boolean {
+  color: var(--color-code-boolean);
+}
+
+.comment {
+  color: var(--color-code-comment);
+  font-style: italic;
+}

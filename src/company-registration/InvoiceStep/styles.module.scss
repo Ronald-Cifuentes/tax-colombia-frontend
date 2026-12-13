@@ -1,0 +1,143 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.links {
+  margin-top: t.$space-2;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.request {
+  margin-bottom: 15px;
+  padding: 12px 16px;
+  border: 1px solid var(--color-help-border);
+  border-radius: 6px;
+  background-color: var(--color-help-surface);
+}
+
+.requestTitle {
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: t.$font-weight-medium;
+  color: var(--color-help-heading);
+}
+
+.row,
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+
+.toolbar {
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.method {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background-color: var(--color-method-badge);
+  color: var(--color-text-on-color);
+  font-size: 11px;
+  font-weight: t.$font-weight-bold;
+}
+
+.url {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background-color: var(--color-endpoint-surface);
+  color: var(--color-dropzone-accent);
+  word-break: break-all;
+}
+
+.header {
+  font-weight: t.$font-weight-medium;
+  color: var(--color-help-label);
+}
+
+.label {
+  display: inline-block;
+  margin-bottom: t.$space-2;
+}
+
+.editor {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 6px;
+  background-color: var(--color-code-surface);
+}
+
+.highlight,
+.input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 16px;
+  overflow: auto;
+  font-family: var(--font-family-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  white-space: pre;
+}
+
+.highlight {
+  pointer-events: none;
+  border-radius: 0;
+}
+
+.input {
+  resize: none;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: transparent;
+  caret-color: var(--color-text-on-color);
+
+  &::selection {
+    background-color: var(--color-code-selection);
+  }
+
+  &::placeholder {
+    color: var(--color-code-comment);
+  }
+
+  &:focus-visible {
+    box-shadow: inset 0 0 0 2px var(--color-dropzone-accent);
+  }
+}
+
+.send {
+  margin: t.$space-3 0 15px;
+  text-align: center;
+}
+
+.example {
+  margin-top: t.$space-3;
+  border-bottom: 1px solid var(--color-border-default);
+}
+
+.summary {
+  min-height: 48px;
+  font-weight: t.$font-weight-bold;
+  line-height: 48px;
+  cursor: pointer;
+}
+
+.note {
+  margin-top: t.$space-2;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.close {
+  margin-top: t.$space-4;
+  text-align: center;
+}

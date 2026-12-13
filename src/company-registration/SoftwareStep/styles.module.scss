@@ -1,0 +1,35 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.form {
+  display: grid;
+  column-gap: 30px;
+
+  @include r.media-md {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.help {
+  grid-column: 1 / -1;
+  margin-top: 6px;
+}
+
+.helpBody {
+  margin-top: t.$space-1;
+}
+
+.preview {
+  margin-left: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-weight: t.$font-weight-medium;
+  text-decoration: underline;
+}
+
+.actions {
+  margin-top: t.$space-4;
+  text-align: center;
+}

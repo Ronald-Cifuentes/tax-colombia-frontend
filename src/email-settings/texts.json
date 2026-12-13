@@ -1,0 +1,24 @@
+{
+  "emailSettings": {
+    "title": "Configuración de Correo",
+    "custom": "Configuración personalizada",
+    "system": "Usando configuración general del sistema",
+    "host": "Servidor SMTP *",
+    "port": "Puerto *",
+    "encryption": "Encriptación *",
+    "username": "Usuario *",
+    "password": "Contraseña *",
+    "newPassword": "Ingrese nueva contraseña para cambiar",
+    "keepPassword": "Deje vacío para mantener la contraseña actual",
+    "fromAddress": "Correo del remitente (From)",
+    "fromAddressPlaceholder": "ej: facturacion@example.com",
+    "fromAddressHelp": "Dirección que verá el cliente como remitente. Si se deja vacío se usará el usuario SMTP.",
+    "fromName": "Nombre del remitente",
+    "fromNamePlaceholder": "ej: Mi Empresa S.A.S.",
+    "fromNameHelp": "Nombre visible del remitente. Si se deja vacío se usará el nombre de la empresa.",
+    "save": "Guardar Configuración",
+    "saved": "Configuracion de correo actualizada exitosamente.",
+    "failed": "Ocurrio un error al actualizar la configuracion de correo.",
+    "passwordPlaceholder": "Contraseña"
+  }
+}

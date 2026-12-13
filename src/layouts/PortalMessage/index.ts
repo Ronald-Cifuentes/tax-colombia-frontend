@@ -1,0 +1,1 @@
+export { PortalMessage } from './PortalMessage'

@@ -1,0 +1,18 @@
+@use '../../design-system/styles/tools/responsive' as r;
+
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.file {
+  height: auto;
+  padding: 0.5rem 1rem;
+  font-size: 1.25rem;
+}
+
+.actions {
+  @include r.media-md {
+    margin-left: 33.333%;
+  }
+}

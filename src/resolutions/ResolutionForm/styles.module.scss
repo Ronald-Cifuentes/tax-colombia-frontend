@@ -1,0 +1,14 @@
+@use '../../design-system/styles/tools/responsive' as r;
+
+.grid {
+  display: grid;
+  column-gap: 30px;
+
+  @include r.media-md {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.wide {
+  grid-column: 1 / -1;
+}

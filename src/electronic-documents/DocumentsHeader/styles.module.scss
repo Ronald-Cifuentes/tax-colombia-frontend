@@ -1,0 +1,9 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.muted {
+  color: var(--color-text-muted);
+}
+
+.bulk {
+  margin-left: t.$space-2;
+}

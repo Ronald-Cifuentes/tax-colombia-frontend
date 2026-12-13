@@ -1,0 +1,51 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.step {
+  display: grid;
+  gap: t.$space-4 30px;
+
+  @include r.media-md {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 30px;
+  align-content: start;
+}
+
+.half,
+.quarter,
+.threeQuarters,
+.third {
+  grid-column: span 12;
+}
+
+@include r.media-md {
+  .half {
+    grid-column: span 6;
+  }
+
+  .quarter {
+    grid-column: span 3;
+  }
+
+  .threeQuarters {
+    grid-column: span 9;
+  }
+
+  .third {
+    grid-column: span 4;
+  }
+}
+
+.actions {
+  text-align: center;
+
+  @include r.media-md {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,1 @@
+export { CustomerPasswordPage } from './CustomerPasswordPage'

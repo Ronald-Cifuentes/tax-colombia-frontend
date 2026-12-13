@@ -1,0 +1,20 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.stack {
+  > * {
+    display: flex;
+    width: max-content;
+  }
+
+  > * + * {
+    margin-top: t.$space-1;
+  }
+}
+
+.centered {
+  text-align: center;
+}
+
+.amount {
+  text-align: right;
+}

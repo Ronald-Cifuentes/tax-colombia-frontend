@@ -1,0 +1,44 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.badge {
+  display: inline-block;
+  margin-left: t.$space-2;
+  font-size: 0.7rem;
+  font-weight: t.$font-weight-medium;
+  line-height: 1;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+.habilitation,
+.production {
+  padding: 8px 18px;
+  border-radius: t.$radius-xl;
+}
+
+.habilitation {
+  background: linear-gradient(
+    90deg,
+    var(--color-env-habilitation-start),
+    var(--color-env-habilitation-end)
+  );
+  color: var(--color-env-habilitation-text);
+}
+
+.production {
+  background: linear-gradient(
+    90deg,
+    var(--color-env-production-start),
+    var(--color-env-production-end)
+  );
+  color: var(--color-text-on-color);
+}
+
+.mismatch {
+  margin-left: t.$space-1;
+  padding: 0.25em 0.4em;
+  border-radius: t.$radius-sm;
+  background-color: var(--color-badge-danger);
+  color: var(--color-text-on-color);
+  font-weight: t.$font-weight-bold;
+}

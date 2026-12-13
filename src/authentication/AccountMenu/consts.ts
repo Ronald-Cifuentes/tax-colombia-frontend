@@ -1,0 +1,3 @@
+export const PLATFORM_OWNER_ID = 1
+
+export const TOKEN_NOTICE_MILLISECONDS = 500

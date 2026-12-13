@@ -1,0 +1,9 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.card {
+  margin-top: t.$space-3;
+}
+
+.body {
+  margin-top: 44px;
+}

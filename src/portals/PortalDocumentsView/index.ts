@@ -1,0 +1,1 @@
+export { PortalDocumentsView } from './PortalDocumentsView'

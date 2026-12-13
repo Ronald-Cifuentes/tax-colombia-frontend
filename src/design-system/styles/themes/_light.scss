@@ -1,0 +1,165 @@
+@use '../settings/palette' as p;
+
+:root {
+  --font-family-base: 'Inter', sans-serif;
+  --font-family-portal: 'Raleway', sans-serif;
+  --font-family-mono:
+    SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+
+  --color-surface-base: #{p.$palette-white};
+  --color-surface-muted: #{p.$palette-slate-50};
+  --color-surface-control: #{p.$palette-neutral-50};
+  --color-surface-subtle: #{p.$palette-gray-100};
+
+  --color-text-primary: #{p.$palette-slate-950};
+  --color-text-body: #{p.$palette-gray-900};
+  --color-text-muted: #{p.$palette-slate-400};
+  --color-text-secondary: #{p.$palette-gray-600};
+  --color-text-inverse: #{p.$palette-slate-50};
+  --color-text-on-color: #{p.$palette-white};
+
+  --color-interactive-primary: #{p.$palette-slate-900};
+  --color-link: #{p.$palette-blue-400};
+  --color-edition-link: #{p.$palette-legacy-link};
+  --color-filter-icon-surface: #{p.$palette-gray-120};
+  --color-list-text: #{p.$palette-element-text};
+  --color-list-heading: #{p.$palette-element-heading};
+  --color-list-border: #{p.$palette-gray-150};
+  --color-list-shadow: #{p.$palette-black-shadow};
+  --color-list-stripe: #{p.$palette-gray-50};
+  --color-swagger-surface: #{p.$palette-gray-50};
+  --color-header-separator: #{p.$palette-gray-250};
+  --color-text-sidebar: #{p.$palette-neutral-500};
+
+  --color-border-default: #{p.$palette-slate-200};
+  --color-border-strong: #{p.$palette-slate-400};
+  --color-border-table: #{p.$palette-gray-300};
+  --color-border-focus: #{p.$palette-slate-400};
+  --color-control-border: #{p.$palette-gray-400};
+  --color-control-addon: #{p.$palette-gray-200};
+  --color-focus-shadow: #{p.$palette-neutral-300};
+
+  --color-feedback-danger: #{p.$palette-red-600};
+  --color-feedback-success: #{p.$palette-green-600};
+  --color-feedback-warning: #{p.$palette-orange-600};
+  --color-feedback-info: #{p.$palette-sky-500};
+  --color-feedback-invalid: #{p.$palette-red-500};
+
+  --color-badge-enterprise: #{p.$palette-violet-600};
+  --color-badge-warning: #{p.$palette-amber-400};
+  --color-badge-success: #{p.$palette-green-500};
+  --color-badge-danger: #{p.$palette-red-500};
+
+  --color-alert-success-text: #{p.$palette-alert-success-text};
+  --color-alert-success-surface: #{p.$palette-alert-success-surface};
+  --color-alert-success-border: #{p.$palette-alert-success-border};
+  --color-alert-info-text: #{p.$palette-alert-info-text};
+  --color-alert-info-surface: #{p.$palette-alert-info-surface};
+  --color-alert-info-border: #{p.$palette-alert-info-border};
+  --color-alert-warning-text: #{p.$palette-alert-warning-text};
+  --color-alert-warning-surface: #{p.$palette-alert-warning-surface};
+  --color-alert-warning-border: #{p.$palette-alert-warning-border};
+  --color-alert-danger-text: #{p.$palette-alert-danger-text};
+  --color-alert-danger-surface: #{p.$palette-alert-danger-surface};
+  --color-alert-danger-border: #{p.$palette-alert-danger-border};
+
+  --color-outline-primary: #{p.$palette-blue-600};
+
+  --color-pagination: #{p.$palette-blue-500};
+  --color-pagination-active: #{p.$palette-porto-blue};
+
+  --color-menu-divider: #{p.$palette-gray-150};
+
+  --color-env-habilitation-start: #{p.$palette-gold-400};
+  --color-env-habilitation-end: #{p.$palette-gold-500};
+  --color-env-habilitation-text: #{p.$palette-navy-800};
+  --color-env-production-start: #{p.$palette-royal-500};
+  --color-env-production-end: #{p.$palette-cyan-500};
+
+  --color-table-light-row: #{p.$palette-bootstrap-light-row};
+  --color-table-dark-head: #{p.$palette-bootstrap-text};
+  --color-portal-surface: #{p.$palette-portal-surface};
+  --color-portal-text: #{p.$palette-portal-text};
+  --color-portal-border: #{p.$palette-portal-border};
+  --color-portal-brand: #{p.$palette-portal-brand};
+  --color-portal-heading: #{p.$palette-portal-heading};
+  --color-portal-button: #{p.$palette-portal-button};
+  --color-portal-button-border: #{p.$palette-portal-button-border};
+  --color-portal-input-border: #{p.$palette-portal-input-border};
+  --color-portal-shadow: #{p.$palette-portal-shadow};
+  --color-public-brand: #{p.$palette-porto-blue};
+  --color-log-surface: var(--color-surface-base);
+  --color-log-text: #{p.$palette-bootstrap-text};
+  --color-log-link: #{p.$palette-bootstrap-blue};
+  --color-log-border: #{p.$palette-bootstrap-border};
+  --color-log-border-strong: #{p.$palette-bootstrap-input-border};
+  --color-log-stripe: #{p.$palette-bootstrap-stripe};
+  --color-log-muted: #{p.$palette-bootstrap-muted};
+  --color-log-button: #{p.$palette-bootstrap-dark};
+  --color-log-danger: #{p.$palette-bootstrap-danger};
+  --color-log-warning: #{p.$palette-bootstrap-warning};
+  --color-log-info: #{p.$palette-bootstrap-info};
+  --color-log-active: #{p.$palette-log-active};
+  --color-log-active-border: #{p.$palette-log-active-border};
+  --color-log-dark-surface: #{p.$palette-log-dark-surface};
+  --color-log-dark-text: #{p.$palette-log-dark-text};
+  --color-log-dark-link: #{p.$palette-log-dark-link};
+  --color-log-dark-border: #{p.$palette-log-dark-border};
+  --color-log-dark-active: #{p.$palette-log-dark-active};
+  --color-code-surface: #{p.$palette-onedark-surface};
+  --color-code-text: #{p.$palette-onedark-text};
+  --color-code-key: #{p.$palette-onedark-red};
+  --color-code-string: #{p.$palette-onedark-green};
+  --color-code-number: #{p.$palette-onedark-orange};
+  --color-code-boolean: #{p.$palette-onedark-cyan};
+  --color-code-comment: #{p.$palette-onedark-comment};
+  --color-code-selection: #{p.$palette-element-selection};
+  --color-help-border: #{p.$palette-element-border};
+  --color-help-surface: #{p.$palette-element-surface};
+  --color-help-heading: #{p.$palette-element-heading};
+  --color-help-label: #{p.$palette-element-text};
+  --color-method-badge: #{p.$palette-element-success};
+  --color-endpoint-surface: #{p.$palette-element-code};
+  --color-dropzone-icon: #{p.$palette-element-icon};
+  --color-dropzone-accent: #{p.$palette-element-primary};
+  --color-stepper-line: var(--color-text-muted);
+  --color-stepper-label: #{p.$palette-gray-650};
+  --color-tab-container-rule: #{p.$palette-gray-160};
+  --color-tab-separator: #{p.$palette-gray-180};
+  --color-tab-idle: #{p.$palette-gray-750};
+  --color-tab-strong: #{p.$palette-ink-700};
+  --color-tab-accent: #{p.$palette-blue-650};
+  --color-tab-hover-surface: #{p.$palette-slate-100};
+  --color-tab-quiet: #{p.$palette-cool-500};
+  --color-tab-rule: #{p.$palette-gray-500};
+  --color-tab-line: #{p.$palette-gray-700};
+
+  --color-notice-success: #{p.$palette-notice-success};
+  --color-notice-error: #{p.$palette-notice-error};
+  --color-notice-warning: #{p.$palette-notice-warning};
+  --color-notice-info: #{p.$palette-notice-info};
+  --color-notice-text: #{p.$palette-notice-text};
+  --color-notice-shadow: #{p.$palette-notice-shadow};
+
+  --color-native-button: #{p.$palette-native-button};
+  --color-native-button-border: #{p.$palette-native-button-border};
+  --color-event-green: #{p.$palette-event-green};
+  --color-event-red: #{p.$palette-event-red};
+  --color-event-yellow: #{p.$palette-event-yellow};
+  --color-event-blue: #{p.$palette-event-blue};
+  --color-black: #{p.$palette-black};
+  --color-overlay: #{p.$palette-black-overlay};
+
+  --color-carousel-control: #{p.$palette-black-veil};
+
+  --color-loader-veil: #{p.$palette-white-veil};
+  --color-loader-text: #{p.$palette-gray-600-text};
+
+  --color-backdrop: #{p.$palette-black-translucent};
+
+  --shadow-card: 0 1px 3px 0 #{p.$palette-black-shadow}, 0 1px 2px -1px #{p.$palette-black-shadow};
+  --shadow-toast: 0 4px 12px #{p.$palette-black-toast};
+  --shadow-menu: 0 2px 12px 0 #{p.$palette-black-shadow};
+
+  color-scheme: light;
+}

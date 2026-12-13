@@ -1,0 +1,35 @@
+@use '../../styles/tools/accessibility' as a11y;
+
+.spinner {
+  display: inline-block;
+  border: 0.25em solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  vertical-align: text-bottom;
+  animation: spinner-border 0.75s linear infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation-duration: 1.5s;
+  }
+}
+
+.sm {
+  width: 1rem;
+  height: 1rem;
+  border-width: 0.2em;
+}
+
+.lg {
+  width: 3rem;
+  height: 3rem;
+}
+
+.label {
+  @include a11y.sr-only;
+}
+
+@keyframes spinner-border {
+  to {
+    transform: rotate(360deg);
+  }
+}

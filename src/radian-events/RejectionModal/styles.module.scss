@@ -1,0 +1,19 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.description {
+  margin-bottom: t.$space-3;
+}
+
+.reasons {
+  margin: 0;
+  padding: 0;
+  border: 0;
+
+  legend {
+    margin-bottom: t.$space-1;
+  }
+}
+
+.reason {
+  display: block;
+}

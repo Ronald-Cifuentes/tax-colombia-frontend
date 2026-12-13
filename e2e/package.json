@@ -1,0 +1,16 @@
+{
+  "name": "dian-admin-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Isolated Playwright harness for dian-admin: end-to-end tooling and the visual parity captures against the apidian oracle.",
+  "scripts": {
+    "parity:oracle": "node visual-parity/capture.mjs oracle",
+    "parity:port": "node visual-parity/capture.mjs port",
+    "parity:report": "node visual-parity/report.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "pixelmatch": "8.0.0",
+    "pngjs": "7.0.0"
+  }
+}

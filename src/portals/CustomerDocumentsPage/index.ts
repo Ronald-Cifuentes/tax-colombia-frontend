@@ -1,0 +1,1 @@
+export { CustomerDocumentsPage } from './CustomerDocumentsPage'

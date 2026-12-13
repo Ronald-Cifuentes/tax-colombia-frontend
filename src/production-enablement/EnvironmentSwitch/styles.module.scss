@@ -1,0 +1,38 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.label {
+  display: inline-block;
+  margin-bottom: t.$space-2;
+}
+
+.badgeRow {
+  margin-top: t.$space-2;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: t.$space-1;
+  padding: 8px 18px;
+  border-radius: t.$radius-xl;
+  font-size: 16px;
+  font-weight: t.$font-weight-medium;
+}
+
+.habilitation {
+  background: linear-gradient(
+    90deg,
+    var(--color-env-habilitation-start),
+    var(--color-env-habilitation-end)
+  );
+  color: var(--color-env-habilitation-text);
+}
+
+.production {
+  background: linear-gradient(
+    90deg,
+    var(--color-env-production-start),
+    var(--color-env-production-end)
+  );
+  color: var(--color-text-on-color);
+}

@@ -1,0 +1,71 @@
+@use '../../design-system/styles/settings/z-index' as z;
+@use '../../design-system/styles/tools/accessibility' as a11y;
+
+.stack {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  z-index: z.$z-toast;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(300px, calc(100vw - 30px));
+}
+
+.notice {
+  position: relative;
+  display: block;
+  min-height: 66px;
+  padding: 15px 35px 15px 75px;
+  border-radius: 5px;
+  color: var(--color-notice-text);
+  box-shadow: 0 1px 2px 0 var(--color-notice-shadow);
+}
+
+.success {
+  background-color: var(--color-notice-success);
+}
+
+.error {
+  background-color: var(--color-notice-error);
+}
+
+.warning {
+  background-color: var(--color-notice-warning);
+}
+
+.info {
+  background-color: var(--color-notice-info);
+}
+
+.icon {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--color-notice-text);
+  border-radius: 50%;
+  font-size: 22px;
+}
+
+.text {
+  display: block;
+  font-size: 12px;
+  line-height: 1.3em;
+}
+
+.close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-notice-text);
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+}

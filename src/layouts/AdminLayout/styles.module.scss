@@ -1,0 +1,208 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/settings/z-index' as z;
+@use '../../design-system/styles/tools/responsive' as r;
+@use '../../design-system/styles/tools/accessibility' as a11y;
+@use '../../design-system/styles/tools/animation' as anim;
+
+.shell {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.header {
+  position: relative;
+  z-index: z.$z-fixed;
+  height: t.$header-height * 2;
+  padding-top: t.$header-height;
+  background-color: var(--color-surface-base);
+
+  @include r.media-md {
+    padding-top: 0;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: t.$sidebar-width;
+    height: t.$header-height;
+  }
+}
+
+.menuToggle {
+  position: absolute;
+  top: 14px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 100px;
+  background-color: var(--color-interactive-primary);
+  color: var(--color-text-on-color);
+  font-size: 1rem;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+
+  @include r.media-md {
+    display: none;
+  }
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  height: t.$header-height;
+}
+
+.headerRight {
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: -5.5px;
+    left: calc(100% + 20px);
+    width: 1px;
+    height: 63px;
+    background-color: var(--color-header-separator);
+  }
+
+  @include r.media-md {
+    height: 56px;
+    margin-right: 1.5rem;
+    margin-left: auto;
+
+    &::after {
+      display: none;
+    }
+  }
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: z.$z-modal-backdrop;
+  width: 100%;
+  padding: t.$header-height 0 50px;
+  overflow-y: auto;
+  border: 1px solid var(--color-border-default);
+  background-color: var(--color-surface-base);
+  color: var(--color-text-sidebar);
+  transform: translateX(-100%);
+  visibility: hidden;
+  @include anim.transition(transform, visibility);
+
+  @include r.media-md {
+    z-index: 1020;
+    width: t.$sidebar-width;
+    padding-top: 0;
+    transform: none;
+    visibility: visible;
+  }
+}
+
+.open {
+  transform: none;
+  visibility: visible;
+}
+
+.sidebarHeader {
+  height: 64px;
+  padding: t.$space-2;
+  color: var(--color-text-primary);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 5px 12px;
+  border-radius: t.$radius-md;
+  font-size: t.$font-size-sm;
+  @include a11y.focus-visible-ring;
+
+  &:hover {
+    background-color: var(--color-border-default);
+  }
+}
+
+.brandIcon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 32px;
+  margin-right: 10px;
+  border-radius: t.$radius-lg;
+  background-color: var(--color-interactive-primary);
+  color: var(--color-text-on-color);
+  font-size: 30px;
+}
+
+.brandText {
+  line-height: 1rem;
+}
+
+.brandTitle {
+  font-size: 14px;
+  font-weight: t.$font-weight-semibold;
+  color: var(--color-text-primary);
+}
+
+.brandSubtitle {
+  font-size: 12px;
+  font-weight: t.$font-weight-normal;
+  color: var(--color-text-muted);
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  margin: 4px 8px;
+  padding: 12px;
+  border-radius: t.$radius-md;
+  color: var(--color-text-primary);
+  font-size: t.$font-size-sm;
+  line-height: t.$line-height-base;
+  @include a11y.focus-visible-ring;
+
+  &:hover,
+  &:focus {
+    background-color: var(--color-border-default);
+    color: var(--color-text-primary);
+  }
+
+  svg {
+    flex-shrink: 0;
+    width: 30px;
+    height: 30px;
+    margin-right: t.$space-2;
+    overflow: visible;
+  }
+}
+
+.active {
+  background-color: var(--color-border-default);
+}
+
+.content {
+  padding: 21px 15px;
+
+  @include r.media-md {
+    margin-left: t.$sidebar-width;
+    padding-top: t.$header-height + t.$page-header-height + 21px;
+  }
+}

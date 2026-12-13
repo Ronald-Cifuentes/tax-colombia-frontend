@@ -1,0 +1,1 @@
+export { ResolutionFormModal } from './ResolutionFormModal'

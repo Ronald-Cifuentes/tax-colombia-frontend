@@ -1,0 +1,18 @@
+@use 'sass:list';
+@use '../settings/tokens' as t;
+
+@mixin transition($properties...) {
+  $value: ();
+  @each $property in $properties {
+    $value: list.append(
+      $value,
+      $property t.$transition-duration-fast t.$transition-timing-default,
+      comma
+    );
+  }
+  transition: $value;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}

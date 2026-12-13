@@ -1,0 +1,25 @@
+@use '../settings/breakpoints' as bp;
+
+@mixin media-sm {
+  @media (min-width: bp.$breakpoint-sm) {
+    @content;
+  }
+}
+
+@mixin media-md {
+  @media (min-width: bp.$breakpoint-md) {
+    @content;
+  }
+}
+
+@mixin media-lg {
+  @media (min-width: bp.$breakpoint-lg) {
+    @content;
+  }
+}
+
+@mixin media-xl {
+  @media (min-width: bp.$breakpoint-xl) {
+    @content;
+  }
+}

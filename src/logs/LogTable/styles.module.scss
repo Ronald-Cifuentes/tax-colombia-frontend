@@ -1,0 +1,188 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/tools/accessibility' as a11y;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: t.$space-2;
+  margin-bottom: t.$space-2;
+}
+
+.length,
+.search {
+  display: inline-flex;
+  align-items: center;
+  gap: t.$space-1;
+  font-weight: normal;
+
+  select,
+  input {
+    height: 31px;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid var(--log-border-strong);
+    border-radius: 0.2rem;
+    background-color: var(--log-surface);
+    color: inherit;
+    font-size: 0.875rem;
+  }
+}
+
+.table {
+  width: 100%;
+  margin-bottom: 1rem;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+
+  th,
+  td {
+    padding: 0.75rem;
+    border-top: 1px solid var(--log-border);
+    vertical-align: top;
+  }
+
+  thead th {
+    border-bottom: 2px solid var(--log-border);
+    vertical-align: bottom;
+  }
+
+  tbody tr:nth-of-type(odd) {
+    background-color: var(--log-stripe);
+  }
+}
+
+.sort {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: t.$space-2;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-weight: t.$font-weight-bold;
+  text-align: left;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+}
+
+.sortIdle {
+  opacity: 0.3;
+}
+
+.sortActive {
+  opacity: 0.8;
+}
+
+.level {
+  white-space: nowrap;
+}
+
+.danger {
+  color: var(--log-danger);
+}
+
+.warning {
+  color: var(--log-warning);
+}
+
+.info {
+  color: var(--log-info);
+}
+
+.date {
+  min-width: 75px;
+}
+
+.text {
+  word-break: break-all;
+}
+
+.expand {
+  position: relative;
+  float: right;
+  margin: 0 0 0.5rem 0.5rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--log-button);
+  border-radius: 0.2rem;
+  background: transparent;
+  color: var(--log-button);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+
+  &:hover {
+    background-color: var(--log-button);
+    color: var(--log-surface);
+  }
+}
+
+.stack {
+  font-size: 0.85em;
+  white-space: pre-wrap;
+}
+
+.empty {
+  text-align: center;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: t.$space-2;
+
+  @include r.media-md {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  button,
+  .gap {
+    display: block;
+    min-width: 44px;
+    min-height: 44px;
+    margin-left: -1px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid var(--log-border);
+    background-color: var(--log-surface);
+    color: var(--log-link);
+    line-height: 1.6;
+  }
+
+  button:disabled {
+    color: var(--log-muted);
+  }
+
+  button:focus-visible {
+    @include a11y.focus-visible-ring;
+  }
+
+  li:first-child button {
+    border-radius: 0.25rem 0 0 0.25rem;
+  }
+
+  li:last-child button {
+    border-radius: 0 0.25rem 0.25rem 0;
+  }
+}
+
+.current {
+  position: relative;
+  z-index: 1;
+  border-color: var(--log-link) !important;
+  background-color: var(--log-link) !important;
+  color: var(--log-surface) !important;
+}

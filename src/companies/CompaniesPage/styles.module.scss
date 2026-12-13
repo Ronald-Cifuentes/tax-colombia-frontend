@@ -1,0 +1,53 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/tools/responsive' as r;
+@use '../../design-system/styles/tools/accessibility' as a11y;
+
+.create {
+  margin-right: t.$space-2;
+}
+
+.filters {
+  margin-bottom: t.$space-4;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  margin: 0 -15px;
+}
+
+.filterField,
+.searchField {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.filterField {
+  @include r.media-md {
+    flex-basis: 33.333333%;
+    max-width: 33.333333%;
+  }
+}
+
+.searchField {
+  @include r.media-md {
+    flex-basis: 66.666667%;
+    max-width: 66.666667%;
+  }
+}
+
+.label {
+  display: inline-block;
+  margin-bottom: t.$space-2;
+}
+
+.actions {
+  text-align: right;
+}
+
+.total {
+  text-align: center;
+  color: var(--color-text-muted);
+}

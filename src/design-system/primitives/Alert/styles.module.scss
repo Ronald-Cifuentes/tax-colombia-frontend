@@ -1,0 +1,49 @@
+@use '../../styles/settings/tokens' as t;
+@use '../../styles/tools/accessibility' as a11y;
+
+.alert {
+  position: relative;
+  margin-top: 10px;
+  margin-bottom: t.$space-4;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid transparent;
+  border-radius: t.$radius-sm;
+}
+
+.success {
+  color: var(--color-alert-success-text);
+  background-color: var(--color-alert-success-surface);
+  border-color: var(--color-alert-success-border);
+}
+
+.info {
+  color: var(--color-alert-info-text);
+  background-color: var(--color-alert-info-surface);
+  border-color: var(--color-alert-info-border);
+}
+
+.warning {
+  color: var(--color-alert-warning-text);
+  background-color: var(--color-alert-warning-surface);
+  border-color: var(--color-alert-warning-border);
+}
+
+.danger {
+  color: var(--color-alert-danger-text);
+  background-color: var(--color-alert-danger-surface);
+  border-color: var(--color-alert-danger-border);
+}
+
+.dismiss {
+  position: absolute;
+  top: 12px;
+  right: 19px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-alert-danger-text);
+  font-size: 1.5rem;
+  line-height: 1;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+}

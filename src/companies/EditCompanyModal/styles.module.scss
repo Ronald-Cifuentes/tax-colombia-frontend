@@ -1,0 +1,65 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.tabContent {
+  padding: t.$space-4;
+  border: 1px solid var(--color-border-table);
+  border-top: none;
+  border-bottom-left-radius: t.$radius-sm;
+  border-bottom-right-radius: t.$radius-sm;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 30px;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.columns {
+  display: grid;
+  column-gap: 30px;
+  margin-top: t.$space-2;
+
+  @include r.media-md {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.inputGroup {
+  display: flex;
+
+  input {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  button {
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+  }
+}
+
+.preview {
+  text-align: center;
+}
+
+.previewImage {
+  max-width: 300px;
+  max-height: 200px;
+  padding: t.$space-1;
+  border: 1px solid var(--color-border-table);
+  border-radius: t.$radius-sm;
+}
+
+.notice {
+  padding-top: t.$space-2;
+  padding-bottom: t.$space-2;
+}
+
+.noticeIcon {
+  margin-right: t.$space-2;
+}

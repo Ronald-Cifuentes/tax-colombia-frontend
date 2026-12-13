@@ -1,0 +1,29 @@
+@use '../../styles/settings/tokens' as t;
+
+.card {
+  border: 1px solid var(--color-border-default);
+  border-radius: 13px;
+  background-color: var(--color-surface-base);
+}
+
+.header {
+  padding: 18px;
+  border-bottom: 1px solid var(--color-border-default);
+  border-radius: t.$radius-xl t.$radius-xl 0 0;
+  background-color: var(--color-border-default);
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  gap: t.$space-1;
+  font-size: 14.3px;
+  font-weight: 300;
+  line-height: 18px;
+  color: var(--color-text-primary);
+}
+
+.body {
+  padding: 20px;
+  border-radius: t.$radius-xl;
+}

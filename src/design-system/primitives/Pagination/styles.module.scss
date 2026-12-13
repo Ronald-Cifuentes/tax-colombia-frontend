@@ -1,0 +1,55 @@
+@use '../../styles/tools/accessibility' as a11y;
+
+.pagination {
+  display: flex;
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--color-border-table);
+  background-color: var(--color-surface-base);
+  color: var(--color-pagination);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+
+  &:disabled {
+    cursor: default;
+    color: var(--color-tab-rule);
+  }
+}
+
+.item {
+  &:first-child .link {
+    border-top-left-radius: 0.2rem;
+    border-bottom-left-radius: 0.2rem;
+  }
+
+  &:last-child .link {
+    border-top-right-radius: 0.2rem;
+    border-bottom-right-radius: 0.2rem;
+  }
+
+  & + & .link {
+    margin-left: -1px;
+  }
+}
+
+.active {
+  background-color: var(--color-pagination-active);
+  border-color: var(--color-pagination-active);
+  color: var(--color-text-on-color);
+}
+
+.gap {
+  color: var(--color-tab-rule);
+}

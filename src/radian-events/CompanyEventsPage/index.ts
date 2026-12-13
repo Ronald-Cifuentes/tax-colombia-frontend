@@ -1,0 +1,1 @@
+export { CompanyEventsPage } from './CompanyEventsPage'

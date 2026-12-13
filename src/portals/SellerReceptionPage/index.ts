@@ -1,0 +1,1 @@
+export { SellerReceptionPage } from './SellerReceptionPage'

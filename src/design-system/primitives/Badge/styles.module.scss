@@ -1,0 +1,43 @@
+@use '../../styles/settings/tokens' as t;
+
+.badge {
+  display: inline-block;
+  padding: 0.25em 0.4em;
+  font-size: 75%;
+  font-weight: t.$font-weight-bold;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: t.$radius-sm;
+}
+
+.warning {
+  background-color: var(--color-badge-warning);
+  color: var(--color-text-body);
+}
+
+.success {
+  background-color: var(--color-badge-success);
+  color: var(--color-text-on-color);
+}
+
+.danger {
+  background-color: var(--color-badge-danger);
+  color: var(--color-text-on-color);
+}
+
+.secondary {
+  background-color: var(--color-text-muted);
+  color: var(--color-text-on-color);
+}
+
+.enterprise {
+  padding: 0.4rem 0.55rem;
+  border-radius: 100%;
+  background-color: var(--color-badge-enterprise);
+  color: var(--color-text-on-color);
+  font-size: 10px;
+  font-weight: t.$font-weight-semibold;
+  letter-spacing: 0.3px;
+}

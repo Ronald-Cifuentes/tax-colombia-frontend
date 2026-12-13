@@ -1,0 +1,97 @@
+@use '../../styles/settings/tokens' as t;
+@use '../../styles/tools/accessibility' as a11y;
+
+.card {
+  margin-bottom: t.$space-2;
+}
+
+.panel {
+  padding: t.$space-2 t.$space-4;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: t.$space-2;
+  max-width: 940px;
+}
+
+.icon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 36px;
+  border: 1px solid var(--color-control-border);
+  border-radius: t.$radius-sm;
+  background-color: var(--color-filter-icon-surface);
+  color: var(--color-text-secondary);
+  font-size: t.$font-size-sm;
+}
+
+.field {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 150px;
+}
+
+.value {
+  flex: 1 1 240px;
+  min-width: 200px;
+  max-width: 460px;
+}
+
+.date {
+  flex: 0 0 auto;
+  width: 150px;
+}
+
+.separator {
+  padding: 0 0.15rem;
+  color: var(--color-text-secondary);
+}
+
+.submit,
+.clear {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: t.$space-1;
+  height: 36px;
+  padding: 0 0.85rem;
+  border: 1px solid transparent;
+  border-radius: t.$radius-md;
+  font-size: t.$font-size-md;
+  white-space: nowrap;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+}
+
+.submit {
+  border-color: var(--color-interactive-primary);
+  background-color: var(--color-interactive-primary);
+  color: var(--color-text-inverse);
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.clear {
+  border-color: var(--color-text-secondary);
+  background-color: transparent;
+  color: var(--color-text-secondary);
+
+  &:hover {
+    background-color: var(--color-text-secondary);
+    color: var(--color-text-on-color);
+  }
+}
+
+.results {
+  display: block;
+  margin-top: t.$space-2;
+  color: var(--color-text-muted);
+}

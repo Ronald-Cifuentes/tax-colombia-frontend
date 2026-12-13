@@ -1,0 +1,20 @@
+@use '../../design-system/styles/settings/z-index' as z;
+
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: z.$z-toast;
+  min-width: 320px;
+  max-width: 500px;
+}
+
+.alert {
+  margin: 0;
+  padding-right: 4rem;
+  box-shadow: var(--shadow-toast);
+}
+
+.message {
+  margin-top: 5px;
+}

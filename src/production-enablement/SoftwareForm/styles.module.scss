@@ -1,0 +1,19 @@
+@use '../../design-system/styles/tools/responsive' as r;
+
+.row {
+  display: grid;
+  column-gap: 30px;
+
+  @include r.media-md {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.required {
+  color: var(--color-feedback-invalid);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}

@@ -1,0 +1,11 @@
+{
+  "apiDocumentation": {
+    "title": "Documentación",
+    "openInNewTab": "Abrir documentación en nueva pestaña",
+    "missingUrl": "Falta configurar VITE_DOCUMENTATION_URL en el archivo .env para cargar la documentación aquí.",
+    "swaggerTitle": "Documentación del API",
+    "postmanPrefix": "Para visualizar y testear todos los servicios del API, puede descargar y hacer pruebas con la",
+    "postmanLink": "colección de Postman",
+    "backToApp": "Volver a la aplicación"
+  }
+}

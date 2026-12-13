@@ -1,0 +1,5 @@
+@use '../tools/accessibility' as a11y;
+
+.u-sr-only {
+  @include a11y.sr-only;
+}

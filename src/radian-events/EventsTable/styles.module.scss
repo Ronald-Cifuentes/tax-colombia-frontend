@@ -1,0 +1,83 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/settings/z-index' as z;
+@use '../../design-system/styles/tools/accessibility' as a11y;
+
+.frame {
+  margin-top: 0;
+  border: 0;
+}
+
+.empty {
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.amount {
+  text-align: right;
+}
+
+.download {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-link);
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+}
+
+.event {
+  position: relative;
+  padding: 1px 6px;
+  border: 2px outset var(--color-native-button-border);
+  background-color: var(--color-native-button);
+  color: var(--color-text-primary);
+  font-size: 13.333px;
+  line-height: normal;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+}
+
+.green {
+  color: var(--color-event-green);
+}
+
+.red {
+  color: var(--color-event-red);
+}
+
+.yellow {
+  color: var(--color-event-yellow);
+}
+
+.blue {
+  color: var(--color-event-blue);
+}
+
+.black {
+  color: var(--color-black);
+}
+
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  padding: t.$space-1 t.$space-2 t.$space-2;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: z.$z-modal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-overlay);
+}
+
+.overlayBox {
+  padding: 30px 40px;
+  border-radius: t.$radius-md;
+  background-color: var(--color-surface-base);
+  text-align: center;
+  box-shadow: var(--shadow-toast);
+}

@@ -1,0 +1,19 @@
+@use '../../design-system/styles/tools/responsive' as r;
+
+.column {
+  max-width: 730px;
+  margin: 0 auto;
+}
+
+.form {
+  @include r.media-md {
+    max-width: 50%;
+  }
+}
+
+.actions {
+  @include r.media-md {
+    margin-left: 66.666%;
+    white-space: nowrap;
+  }
+}

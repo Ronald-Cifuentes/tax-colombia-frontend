@@ -1,0 +1,30 @@
+@use '../../design-system/styles/tools/responsive' as r;
+
+.container {
+  margin: 0 auto;
+  padding: 0 15px;
+
+  @include r.media-sm {
+    max-width: 540px;
+  }
+
+  @include r.media-md {
+    max-width: 720px;
+  }
+
+  @include r.media-lg {
+    max-width: 960px;
+  }
+
+  @include r.media-xl {
+    max-width: 1140px;
+  }
+}
+
+.title {
+  margin: 20px 0 10px;
+  font-size: 2.25em;
+  font-weight: 500;
+  line-height: 42px;
+  letter-spacing: -1px;
+}

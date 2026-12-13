@@ -1,0 +1,19 @@
+.search {
+  display: grid;
+  grid-template-columns: 7fr 3fr auto;
+  gap: 1rem;
+  align-items: start;
+  padding: 0.5rem;
+}
+
+.field,
+.value {
+  width: 100%;
+  min-width: 0;
+}
+
+.field {
+  height: 38px;
+  padding: 6px 28px 6px 12px;
+  font-size: 0.9rem;
+}

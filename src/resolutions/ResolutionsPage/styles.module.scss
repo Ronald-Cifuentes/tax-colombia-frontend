@@ -1,0 +1,23 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.subtitle {
+  color: var(--color-text-muted);
+}
+
+.create {
+  margin-left: t.$space-2;
+}
+
+.frame {
+  margin-top: 0;
+}
+
+.actions {
+  text-align: right;
+}
+
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: t.$space-5;
+}

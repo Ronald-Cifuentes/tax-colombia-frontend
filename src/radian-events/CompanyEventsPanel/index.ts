@@ -1,0 +1,1 @@
+export { CompanyEventsPanel } from './CompanyEventsPanel'

@@ -1,0 +1,19 @@
+{
+  "authentication": {
+    "brand": "APIDIAN",
+    "title": "Iniciar Sesión",
+    "subtitle": "Acceso solo para administradores de cuentas",
+    "email": "Dirección de Correo",
+    "emailPlaceholder": "correo@example.com",
+    "password": "Contraseña",
+    "passwordPlaceholder": "********",
+    "remember": "Recordarme",
+    "submit": "Iniciar Sesión",
+    "editionPrefix": "Facturalatam.com",
+    "editionSuffix": "Community Edition",
+    "accountMenu": "Cuenta de {name}",
+    "copyToken": "Copiar Token",
+    "tokenCopied": "Token copiado al portapapeles",
+    "signOut": "Cerrar Sesión"
+  }
+}

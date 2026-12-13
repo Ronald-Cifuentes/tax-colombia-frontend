@@ -1,0 +1,8 @@
+{
+  "taxes": {
+    "title": "Lista de Impuesto",
+    "name": "Nombre",
+    "description": "Description",
+    "code": "Code"
+  }
+}

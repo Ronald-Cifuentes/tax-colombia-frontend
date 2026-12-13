@@ -1,0 +1,49 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/settings/z-index' as z;
+
+.page {
+  margin-top: t.$space-4;
+}
+
+.tabIcon {
+  width: 24px;
+  height: 24px;
+  margin-right: 2px;
+}
+
+.enterprise {
+  margin-left: 2px;
+}
+
+.muted {
+  color: var(--color-text-muted);
+}
+
+.pane {
+  margin-top: t.$space-2;
+}
+
+.content {
+  min-height: 350px;
+  background-color: var(--color-surface-base);
+}
+
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: z.$z-toast;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: var(--color-loader-veil);
+  backdrop-filter: blur(4px);
+  color: var(--color-tab-accent);
+}
+
+.loaderText {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  color: var(--color-loader-text);
+}

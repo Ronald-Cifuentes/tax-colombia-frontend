@@ -1,0 +1,78 @@
+@use '../../design-system/styles/tools/responsive' as r;
+
+.app {
+  min-height: 100vh;
+  background-color: var(--color-portal-surface);
+  color: var(--color-portal-text);
+  font-family: var(--font-family-portal);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.navbar {
+  min-height: 50px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--color-portal-border);
+  background-color: var(--color-surface-base);
+}
+
+.container {
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 15px;
+  padding-left: 15px;
+
+  @include r.media-md {
+    width: 750px;
+  }
+
+  @include r.media-lg {
+    width: 970px;
+  }
+
+  @include r.media-xl {
+    width: 1170px;
+  }
+}
+
+.brand {
+  display: inline-block;
+  height: 50px;
+  padding: 14px 0;
+  color: var(--color-portal-brand);
+  font-size: 18px;
+  line-height: 22px;
+
+  &:hover,
+  &:focus {
+    color: var(--color-portal-brand);
+  }
+}
+
+.panel {
+  margin-bottom: 22px;
+  border: 1px solid var(--color-portal-border);
+  border-radius: 4px;
+  background-color: var(--color-surface-base);
+  box-shadow: 0 1px 1px var(--color-portal-shadow);
+
+  @include r.media-md {
+    width: 66.666%;
+    margin-left: 16.666%;
+  }
+}
+
+.heading {
+  margin: 0;
+  padding: 10px 15px;
+  border-bottom: 1px solid var(--color-portal-border);
+  border-radius: 3px 3px 0 0;
+  font-size: 14px;
+  font-weight: normal;
+  line-height: 1.6;
+  color: var(--color-portal-heading);
+}
+
+.body {
+  padding: 15px;
+}

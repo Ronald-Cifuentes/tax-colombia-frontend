@@ -1,0 +1,30 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.tab {
+  padding: t.$space-4;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: t.$space-4 0 t.$space-2;
+
+  h5 {
+    font-size: 14.3px;
+    font-weight: t.$font-weight-normal;
+  }
+}
+
+.note {
+  color: var(--color-text-muted);
+}
+
+.actions {
+  text-align: right;
+}
+
+.empty {
+  text-align: center;
+  color: var(--color-text-muted);
+}

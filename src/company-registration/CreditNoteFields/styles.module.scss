@@ -1,0 +1,27 @@
+@use '../../design-system/styles/tools/accessibility' as a11y;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.box {
+  display: grid;
+  grid-column: 1 / -1;
+  column-gap: 30px;
+  margin: 10px 0 0;
+  padding: 12px 12px 8px;
+  border: 1px dashed var(--color-help-border);
+  border-radius: 6px;
+  background-color: var(--color-help-surface);
+
+  @include r.media-md {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.legend {
+  @include a11y.sr-only;
+}
+
+.half {
+  @include r.media-md {
+    grid-column: span 2;
+  }
+}

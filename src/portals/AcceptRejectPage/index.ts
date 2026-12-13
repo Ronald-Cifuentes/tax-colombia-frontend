@@ -1,0 +1,1 @@
+export { AcceptRejectPage } from './AcceptRejectPage'

@@ -1,0 +1,67 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.step {
+  display: grid;
+  gap: 0 30px;
+
+  @include r.media-md {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.form {
+  display: grid;
+  column-gap: 30px;
+
+  @include r.media-md {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.form > :first-child {
+  grid-column: 1 / -1;
+}
+
+.chosen {
+  margin-top: t.$space-1;
+  font-size: 13px;
+}
+
+.help {
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px dashed var(--color-help-border);
+  border-radius: 6px;
+  background-color: var(--color-help-surface);
+  text-align: center;
+  align-self: start;
+}
+
+.helpIcon {
+  font-size: 22px;
+  color: var(--color-dropzone-accent);
+}
+
+.helpTitle {
+  margin: 6px 0 4px;
+  font-size: 12.5px;
+  font-weight: t.$font-weight-medium;
+  color: var(--color-help-heading);
+}
+
+.helpText {
+  margin-bottom: 10px;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--color-text-secondary);
+}
+
+.actions {
+  margin-top: t.$space-4;
+  text-align: center;
+
+  @include r.media-md {
+    grid-column: 1 / -1;
+  }
+}

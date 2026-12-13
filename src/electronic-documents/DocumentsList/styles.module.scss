@@ -1,0 +1,31 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  text-align: center;
+}
+
+.emptyAlert {
+  display: inline-block;
+  margin: 0;
+  padding: t.$space-3 t.$space-5;
+  font-size: 1.1rem;
+}
+
+.card {
+  margin-top: 2.2rem;
+}
+
+.amount {
+  text-align: right;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  margin-top: t.$space-2;
+  padding: 0.75rem 1.25rem;
+}

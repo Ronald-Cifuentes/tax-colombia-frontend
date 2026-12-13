@@ -1,0 +1,42 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.subtitle {
+  color: var(--color-text-muted);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.half,
+.quarter {
+  flex: 0 0 100%;
+  max-width: 100%;
+  padding: 0 15px;
+}
+
+.half {
+  @include r.media-md {
+    flex-basis: 50%;
+    max-width: 50%;
+  }
+}
+
+.quarter {
+  @include r.media-md {
+    flex-basis: 25%;
+    max-width: 25%;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.backButton {
+  margin-right: t.$space-2;
+}

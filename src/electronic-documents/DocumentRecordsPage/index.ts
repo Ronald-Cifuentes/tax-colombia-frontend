@@ -1,0 +1,1 @@
+export { DocumentRecordsPage } from './DocumentRecordsPage'

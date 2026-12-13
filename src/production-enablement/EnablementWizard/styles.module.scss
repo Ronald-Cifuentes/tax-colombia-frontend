@@ -1,0 +1,21 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.wizard {
+  margin-top: t.$space-4;
+}
+
+.errors {
+  margin: 0;
+}
+
+.saveRow {
+  grid-column: 1 / -1;
+  margin-top: t.$space-4;
+  text-align: right;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: t.$space-5;
+}

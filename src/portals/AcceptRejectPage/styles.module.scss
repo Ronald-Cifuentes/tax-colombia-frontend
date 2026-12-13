@@ -1,0 +1,42 @@
+@use '../../design-system/styles/tools/accessibility' as a11y;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.block {
+  padding: 0 15px;
+
+  @include r.media-md {
+    width: 83.333%;
+    margin-left: 16.666%;
+  }
+}
+
+.text {
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.reasons {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.reason {
+  display: inline;
+  font-weight: normal;
+}
+
+.button {
+  min-height: 36px;
+  margin: 0 -32px 0 0;
+  padding: 6px 12px;
+  border: 1px solid var(--color-portal-button-border);
+  border-radius: 4px;
+  background-color: var(--color-portal-button);
+  color: var(--color-text-on-color);
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: normal;
+  text-align: left;
+  @include a11y.focus-visible-ring;
+}

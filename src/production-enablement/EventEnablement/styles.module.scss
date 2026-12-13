@@ -1,0 +1,15 @@
+@use '../../design-system/styles/settings/tokens' as t;
+@use '../../design-system/styles/tools/responsive' as r;
+
+.panel {
+  margin-top: t.$space-4;
+}
+
+.columns {
+  display: grid;
+  gap: 30px;
+
+  @include r.media-md {
+    grid-template-columns: 2fr 1fr;
+  }
+}

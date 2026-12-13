@@ -1,0 +1,63 @@
+@use '../../design-system/styles/tools/accessibility' as a11y;
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  margin-bottom: 1rem;
+  border-collapse: collapse;
+  font-size: 13px;
+
+  td {
+    line-height: 13px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+    border-top: 1px solid var(--color-border-default);
+    vertical-align: top;
+    text-align: left;
+  }
+
+  tbody tr {
+    background-color: var(--color-table-light-row);
+  }
+}
+
+.dark thead th {
+  border-color: var(--color-table-dark-head);
+  background-color: var(--color-table-dark-head);
+  color: var(--color-text-on-color);
+  font-weight: 700;
+}
+
+.light thead th {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text-secondary);
+}
+
+.icon {
+  position: relative;
+  display: inline-block;
+  color: var(--color-link);
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+}
+
+.legacy {
+  position: relative;
+  padding: 1px 6px;
+  border: 2px outset var(--color-native-button-border);
+  background-color: var(--color-native-button);
+  color: var(--color-text-primary);
+  font-size: 12px;
+  @include a11y.touch-target;
+  @include a11y.focus-visible-ring;
+}
+
+.accepted {
+  color: var(--color-feedback-success);
+}

@@ -1,0 +1,63 @@
+@use '../../styles/settings/tokens' as t;
+@use '../../styles/tools/accessibility' as a11y;
+
+.carousel {
+  position: relative;
+  text-align: center;
+}
+
+.slide {
+  margin: 0;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto t.$space-2;
+}
+
+.control {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 5%;
+  border: 0;
+  background: var(--color-carousel-control);
+  color: var(--color-text-on-color);
+  font-size: 2rem;
+  @include a11y.focus-visible-ring;
+}
+
+.previous {
+  left: 0;
+}
+
+.next {
+  right: 0;
+}
+
+.indicators {
+  display: flex;
+  justify-content: center;
+  gap: t.$space-1;
+  margin: t.$space-2 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.indicator,
+.current {
+  position: relative;
+  width: 30px;
+  height: 3px;
+  padding: 0;
+  border: 0;
+  background-color: var(--color-text-muted);
+  @include a11y.touch-target;
+}
+
+.current {
+  background-color: var(--color-interactive-primary);
+}

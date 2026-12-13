@@ -1,0 +1,1 @@
+export { ResolutionsTab } from './ResolutionsTab'

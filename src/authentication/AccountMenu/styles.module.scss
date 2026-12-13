@@ -1,0 +1,35 @@
+@use '../../design-system/styles/settings/tokens' as t;
+
+.account {
+  display: flex;
+}
+
+.trigger {
+  padding: 0;
+  border-radius: 50%;
+}
+
+.initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: t.$radius-full;
+  background-color: var(--color-border-default);
+  color: var(--color-text-primary);
+  font-size: 16px;
+  font-weight: t.$font-weight-semibold;
+  line-height: t.$line-height-base;
+  text-transform: uppercase;
+}
+
+.name {
+  font-size: 13px;
+  color: var(--color-text-primary);
+}
+
+.email {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}

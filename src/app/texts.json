@@ -1,0 +1,13 @@
+{
+  "navigation": {
+    "brandTitle": "Apidian Community Edition",
+    "brandSubtitle": "Menu",
+    "menuLabel": "Menú principal",
+    "toggleMenu": "Mostrar u ocultar el menú",
+    "companies": "Empresas",
+    "documentation": "Documentación",
+    "logs": "Logs",
+    "documentList": "Listado de documentos",
+    "radianEvents": "Eventos RADIAN"
+  }
+}
