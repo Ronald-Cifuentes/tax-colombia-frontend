@@ -60,6 +60,6 @@ export default {
   moduleDirectories: ['node_modules', 'src'],
   setupFilesAfterEnv: ['<rootDir>/jest-setup.ts'],
   coverageDirectory: 'coverage',
-  coverageReporters: [['lcov', { projectRoot: '..' }], 'text', 'text-summary', 'json-summary'],
+  coverageReporters: ['lcov', 'text', 'text-summary', 'json-summary'],
   modulePathIgnorePatterns: ['builds', 'node_modules'],
 }
