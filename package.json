@@ -24,8 +24,8 @@
   },
   "dependencies": {
     "@preact/signals-react": "3.12.0",
-    "react": "19.2.7",
-    "react-dom": "19.2.7",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "react-icons": "^5.7.0",
     "wouter": "3.13.0",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
