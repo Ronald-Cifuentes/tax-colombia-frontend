@@ -6,18 +6,13 @@ REPO_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
 DIST_DIR="$REPO_ROOT/dist/assets"
 INDEX_HTML="$REPO_ROOT/dist/index.html"
 
-MAIN_RAW_LIMIT=244000
-MAIN_GZIP_LIMIT=76800
-STARTUP_RAW_LIMIT=94000
-STARTUP_GZIP_LIMIT=31000
+FIRST_LOAD_RAW_LIMIT=290000
+FIRST_LOAD_GZIP_LIMIT=89000
 ROUTE_CHUNK_RAW_LIMIT=46000
 ROUTE_CHUNK_GZIP_LIMIT=13500
 SHEETJS_PATTERN='xlsx-*.js'
 SHEETJS_RAW_LIMIT=400000
 SHEETJS_GZIP_LIMIT=132000
-
-MAIN_RAW_WARNING=$((MAIN_RAW_LIMIT * 9 / 10))
-MAIN_GZIP_WARNING=$((MAIN_GZIP_LIMIT * 9 / 10))
 
 EXIT_CODE=0
 VIOLATIONS=()
@@ -53,34 +48,21 @@ if [ -z "$MAIN_BUNDLE" ]; then
   exit 2
 fi
 
-MAIN_RAW=$(raw_size "$MAIN_BUNDLE")
-MAIN_GZIP=$(gzip_size "$MAIN_BUNDLE")
-
-echo "=== Main Bundle Budget Check ==="
-echo "File: $(basename "$MAIN_BUNDLE")"
-echo "Raw size:  $MAIN_RAW bytes (limit: $MAIN_RAW_LIMIT, warning: $MAIN_RAW_WARNING)"
-echo "Gzip size: $MAIN_GZIP bytes (limit: $MAIN_GZIP_LIMIT, warning: $MAIN_GZIP_WARNING)"
-[ "$MAIN_RAW" -gt "$MAIN_RAW_WARNING" ] && echo "WARNING: Main bundle raw size approaching limit"
-[ "$MAIN_GZIP" -gt "$MAIN_GZIP_WARNING" ] && echo "WARNING: Main bundle gzip size approaching limit"
-check_limit "Main bundle raw" "$MAIN_RAW" "$MAIN_RAW_LIMIT"
-check_limit "Main bundle gzip" "$MAIN_GZIP" "$MAIN_GZIP_LIMIT"
-
 STARTUP_CHUNKS=$(grep -o '<link rel="modulepreload"[^>]*href="/assets/[^"]*\.js"' "$INDEX_HTML" | sed -E 's#.*href="/assets/##; s#"$##' || true)
 
-echo ""
-echo "=== Startup Shared Chunks (modulepreloaded by index.html) ==="
-STARTUP_RAW=0
-STARTUP_GZIP=0
-for NAME in $STARTUP_CHUNKS; do
+echo "=== First Load (entry chunk and the chunks index.html modulepreloads) ==="
+FIRST_LOAD_RAW=0
+FIRST_LOAD_GZIP=0
+for NAME in "$(basename "$MAIN_BUNDLE")" $STARTUP_CHUNKS; do
   CHUNK_RAW=$(raw_size "$DIST_DIR/$NAME")
   CHUNK_GZIP=$(gzip_size "$DIST_DIR/$NAME")
   echo "Chunk: $NAME  raw $CHUNK_RAW  gzip $CHUNK_GZIP"
-  STARTUP_RAW=$((STARTUP_RAW + CHUNK_RAW))
-  STARTUP_GZIP=$((STARTUP_GZIP + CHUNK_GZIP))
+  FIRST_LOAD_RAW=$((FIRST_LOAD_RAW + CHUNK_RAW))
+  FIRST_LOAD_GZIP=$((FIRST_LOAD_GZIP + CHUNK_GZIP))
 done
-echo "Total: raw $STARTUP_RAW  gzip $STARTUP_GZIP"
-check_limit "Startup shared chunks raw" "$STARTUP_RAW" "$STARTUP_RAW_LIMIT"
-check_limit "Startup shared chunks gzip" "$STARTUP_GZIP" "$STARTUP_GZIP_LIMIT"
+echo "Total: raw $FIRST_LOAD_RAW  gzip $FIRST_LOAD_GZIP"
+check_limit "First load raw" "$FIRST_LOAD_RAW" "$FIRST_LOAD_RAW_LIMIT"
+check_limit "First load gzip" "$FIRST_LOAD_GZIP" "$FIRST_LOAD_GZIP_LIMIT"
 
 echo ""
 echo "=== Lazy Route Chunk Budget Check ==="
