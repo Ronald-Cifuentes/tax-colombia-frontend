@@ -68,7 +68,7 @@ digest, and the only published port binds to 127.0.0.1.
 
 ## Development without Docker
 
-Node.js 24 and pnpm (`packageManager` in `package.json`). Copy `.env.example` to `.env.local` and
+Node.js 26 and pnpm (`packageManager` in `package.json`). Copy `.env.example` to `.env.local` and
 set `VITE_API_BASE_URL` to a backend that allows the dev server origin.
 
 | Command             | Description                                                               |
