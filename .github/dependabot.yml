@@ -8,11 +8,11 @@ updates:
       default-days: 7
     ignore:
       - dependency-name: typescript
-        update-types: ["version-update:semver-major"]
+        update-types: ['version-update:semver-major']
     groups:
       typescript-eslint:
         patterns:
-          - "@typescript-eslint/*"
+          - '@typescript-eslint/*'
   - package-ecosystem: npm
     directory: /e2e
     schedule:

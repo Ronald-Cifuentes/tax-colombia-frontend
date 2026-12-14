@@ -10,6 +10,7 @@ services:
     build:
       context: .
       target: web
+    pull_policy: build
     <<: *hardening
     environment:
       API_ORIGIN: ${API_ORIGIN:-http://demo-api:8080}
@@ -40,6 +41,7 @@ services:
     build:
       context: .
       target: demo-api
+    pull_policy: build
     <<: *hardening
     profiles: [demo]
     healthcheck:
@@ -63,6 +65,7 @@ services:
     build:
       context: .
       target: test
+    pull_policy: build
     <<: *hardening
     profiles: [test]
     environment:

@@ -31,7 +31,8 @@ To use a real backend, point `API_ORIGIN` at it. Only the UI starts, and it prox
 API_ORIGIN=http://host.docker.internal:8080 docker compose up
 ```
 
-Compose builds the images on the first run; add `--build` after changing the sources.
+Compose rebuilds the images on every run (`pull_policy: build`), so the UI and the tests always use
+the current sources.
 
 ## Test
 
