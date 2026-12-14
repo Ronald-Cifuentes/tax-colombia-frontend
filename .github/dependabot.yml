@@ -9,10 +9,32 @@ updates:
     ignore:
       - dependency-name: typescript
         update-types: ['version-update:semver-major']
+      - dependency-name: 'react'
+        update-types: ['version-update:semver-major', 'version-update:semver-minor']
+      - dependency-name: 'react-dom'
+        update-types: ['version-update:semver-major', 'version-update:semver-minor']
+      - dependency-name: '@types/react'
+        update-types: ['version-update:semver-major', 'version-update:semver-minor']
+      - dependency-name: '@types/react-dom'
+        update-types: ['version-update:semver-major', 'version-update:semver-minor']
     groups:
+      react:
+        patterns:
+          - 'react'
+          - 'react-dom'
+          - '@types/react'
+          - '@types/react-dom'
       typescript-eslint:
         patterns:
           - '@typescript-eslint/*'
+      jest:
+        patterns:
+          - 'jest'
+          - 'jest-environment-jsdom'
+      minor-and-patch:
+        update-types:
+          - 'minor'
+          - 'patch'
   - package-ecosystem: npm
     directory: /e2e
     schedule:
