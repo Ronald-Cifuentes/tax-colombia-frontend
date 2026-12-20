@@ -23,7 +23,7 @@
     "gates": "pnpm format:check && pnpm lint && pnpm ts-check && pnpm knip && pnpm check:css && pnpm test && pnpm build && pnpm budgets && pnpm audit && pnpm check:nginx"
   },
   "dependencies": {
-    "@preact/signals-react": "3.12.0",
+    "@preact/signals-react": "3.13.0",
     "react": "19.2.9",
     "react-dom": "19.2.9",
     "react-icons": "^5.7.0",
@@ -34,7 +34,7 @@
     "@testing-library/dom": "10.4.2",
     "@testing-library/jest-dom": "8.0.0",
     "@testing-library/react": "16.3.3",
-    "@testing-library/user-event": "^14.6.1",
+    "@testing-library/user-event": "^14.6.15",
     "@types/jest": "30.0.0",
     "@types/node": "^26.6.12",
     "@types/react": "19.2.17",
@@ -42,8 +42,8 @@
     "@typescript-eslint/eslint-plugin": "8.75.0",
     "@typescript-eslint/parser": "8.75.0",
     "@vitejs/plugin-react": "6.3.1",
-    "eslint": "10.16.0",
-    "eslint-config-prettier": "10.1.9",
+    "eslint": "10.17.0",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
@@ -53,10 +53,10 @@
     "jest-transform-stub": "2.0.0",
     "knip": "6.55.0",
     "prettier": "3.10.2",
-    "sass": "1.108.2",
+    "sass": "1.109.0",
     "ts-jest": "29.4.15",
     "typescript": "6.0.3",
-    "vite": "8.4.1"
+    "vite": "8.4.2"
   },
   "packageManager": "pnpm@11.5.1+sha512.93f7b57422ea7068257235b4c16eb60762eb68e1dc23723199cc739043ea9be2c4143274a399d8c6defa2b1176226d9ca1c4b63482d6200c1a8fbaa78c1d1485",
   "engines": {
